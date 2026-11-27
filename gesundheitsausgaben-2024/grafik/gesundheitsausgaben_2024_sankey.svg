@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" font-family="Inter, 'Inter Display', sans-serif">
+<style>.h{paint-order:stroke;stroke:#FBFAF7;stroke-width:6px;stroke-linejoin:round}</style>
+<rect width="1200" height="1500" fill="#FBFAF7"/>
+<text x="60" y="92" font-size="50" font-weight="600" fill="#1F1E1C">Wohin fließen 538 Mrd. € für Gesundheit?</text>
+<text x="60" y="140" font-size="26" fill="#52514E">Deutschland 2024 · wer zahlt → wer erhält · in Mrd. €</text>
+<rect x="60" y="168" width="16" height="16" rx="3" fill="#1D9E75"/>
+<text x="84" y="182" font-size="20" fill="#52514E">Sozialvers.</text>
+<rect x="229.2" y="168" width="16" height="16" rx="3" fill="#7F77DD"/>
+<text x="253.2" y="182" font-size="20" fill="#52514E">PKV &amp; Beamte</text>
+<rect x="409.59999999999997" y="168" width="16" height="16" rx="3" fill="#D85A30"/>
+<text x="433.59999999999997" y="182" font-size="20" fill="#52514E">Selbstzahler</text>
+<rect x="590.0" y="168" width="16" height="16" rx="3" fill="#888780"/>
+<text x="614.0" y="182" font-size="20" fill="#52514E">Staat</text>
+<rect x="692.0" y="168" width="16" height="16" rx="3" fill="#BA7517"/>
+<text x="716.0" y="182" font-size="20" fill="#52514E">Pflege</text>
+<rect x="805.2" y="168" width="16" height="16" rx="3" fill="#D4537E"/>
+<text x="829.2" y="182" font-size="20" fill="#52514E">Arzneimittel</text>
+<rect x="985.6" y="168" width="16" height="16" rx="3" fill="#378ADD"/>
+<text x="1009.6" y="182" font-size="20" fill="#52514E">Gebäude</text>
+<rect x="570" y="1120.7" width="590" height="256.3" rx="10" fill="#FAEEDA"/>
+<text x="1148" y="1152.7" font-size="20" font-weight="600" fill="#854F0B" text-anchor="end">Pflege</text>
+<path d="M318,230.00 C449.0,230.00 449.0,230.00 580,230.00 L580,394.47 C449.0,394.47 449.0,394.47 318,394.47 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,394.47 C449.0,394.47 449.0,474.15 580,474.15 L580,548.40 C449.0,548.40 449.0,468.71 318,468.71 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,468.71 C449.0,468.71 449.0,609.14 580,609.14 L580,633.73 C449.0,633.73 449.0,493.30 318,493.30 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,493.30 C449.0,493.30 449.0,680.98 580,680.98 L580,760.60 C449.0,760.60 449.0,572.93 318,572.93 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,572.93 C449.0,572.93 449.0,816.61 580,816.61 L580,841.66 C449.0,841.66 449.0,597.98 318,597.98 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,597.98 C449.0,597.98 449.0,874.56 580,874.56 L580,890.39 C449.0,890.39 449.0,613.81 318,613.81 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,613.81 C449.0,613.81 449.0,932.51 580,932.51 L580,940.35 C449.0,940.35 449.0,621.65 318,621.65 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,621.65 C449.0,621.65 449.0,974.80 580,974.80 L580,990.01 C449.0,990.01 449.0,636.87 318,636.87 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,636.87 C449.0,636.87 449.0,1022.41 580,1022.41 L580,1045.62 C449.0,1045.62 449.0,660.08 318,660.08 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,660.08 C449.0,660.08 449.0,1132.66 580,1132.66 L580,1149.88 C449.0,1149.88 449.0,677.29 318,677.29 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,677.29 C449.0,677.29 449.0,1213.06 580,1213.06 L580,1217.21 C449.0,1217.21 449.0,681.44 318,681.44 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,681.44 C449.0,681.44 449.0,1317.36 580,1317.36 L580,1327.96 C449.0,1327.96 449.0,692.05 318,692.05 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,721.88 C449.0,721.88 449.0,394.47 580,394.47 L580,397.86 C449.0,397.86 449.0,725.27 318,725.27 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,725.27 C449.0,725.27 449.0,548.40 580,548.40 L580,550.66 C449.0,550.66 449.0,727.53 318,727.53 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,727.53 C449.0,727.53 449.0,841.66 580,841.66 L580,842.79 C449.0,842.79 449.0,728.66 318,728.66 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,728.66 C449.0,728.66 449.0,940.35 580,940.35 L580,941.96 C449.0,941.96 449.0,730.28 318,730.28 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,730.28 C449.0,730.28 449.0,990.01 580,990.01 L580,990.98 C449.0,990.98 449.0,731.24 318,731.24 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,731.24 C449.0,731.24 449.0,1045.62 580,1045.62 L580,1047.24 C449.0,1047.24 449.0,732.86 318,732.86 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,763.35 C449.0,763.35 449.0,941.96 580,941.96 L580,950.85 C449.0,950.85 449.0,772.23 318,772.23 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,772.23 C449.0,772.23 449.0,1047.24 580,1047.24 L580,1048.04 C449.0,1048.04 449.0,773.04 318,773.04 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,773.04 C449.0,773.04 449.0,1327.96 580,1327.96 L580,1328.45 C449.0,1328.45 449.0,773.52 318,773.52 Z" fill="#1D9E75" fill-opacity="0.32"/>
+<path d="M318,803.20 C449.0,803.20 449.0,397.86 580,397.86 L580,410.00 C449.0,410.00 449.0,815.35 318,815.35 Z" fill="#AFA9EC" fill-opacity="0.32"/>
+<path d="M318,815.35 C449.0,815.35 449.0,550.66 580,550.66 L580,562.80 C449.0,562.80 449.0,827.49 318,827.49 Z" fill="#AFA9EC" fill-opacity="0.32"/>
+<path d="M318,827.49 C449.0,827.49 449.0,633.73 580,633.73 L580,640.16 C449.0,640.16 449.0,833.92 318,833.92 Z" fill="#AFA9EC" fill-opacity="0.32"/>
+<path d="M318,833.92 C449.0,833.92 449.0,760.60 580,760.60 L580,767.48 C449.0,767.48 449.0,840.80 318,840.80 Z" fill="#AFA9EC" fill-opacity="0.32"/>
+<path d="M318,840.80 C449.0,840.80 449.0,842.79 580,842.79 L580,844.97 C449.0,844.97 449.0,842.98 318,842.98 Z" fill="#AFA9EC" fill-opacity="0.32"/>
+<path d="M318,842.98 C449.0,842.98 449.0,890.39 580,890.39 L580,892.80 C449.0,892.80 449.0,845.39 318,845.39 Z" fill="#AFA9EC" fill-opacity="0.32"/>
+<path d="M318,845.39 C449.0,845.39 449.0,950.85 580,950.85 L580,951.41 C449.0,951.41 449.0,845.95 318,845.95 Z" fill="#AFA9EC" fill-opacity="0.32"/>
+<path d="M318,845.95 C449.0,845.95 449.0,1048.04 580,1048.04 L580,1052.97 C449.0,1052.97 449.0,850.88 318,850.88 Z" fill="#AFA9EC" fill-opacity="0.32"/>
+<path d="M318,850.88 C449.0,850.88 449.0,1149.88 580,1149.88 L580,1150.91 C449.0,1150.91 449.0,851.91 318,851.91 Z" fill="#AFA9EC" fill-opacity="0.32"/>
+<path d="M318,851.91 C449.0,851.91 449.0,1217.21 580,1217.21 L580,1218.81 C449.0,1218.81 449.0,853.51 318,853.51 Z" fill="#AFA9EC" fill-opacity="0.32"/>
+<path d="M318,853.51 C449.0,853.51 449.0,1328.45 580,1328.45 L580,1329.48 C449.0,1329.48 449.0,854.54 318,854.54 Z" fill="#AFA9EC" fill-opacity="0.32"/>
+<path d="M318,884.08 C449.0,884.08 449.0,410.00 580,410.00 L580,414.98 C449.0,414.98 449.0,889.05 318,889.05 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,889.05 C449.0,889.05 449.0,562.80 580,562.80 L580,567.78 C449.0,567.78 449.0,894.03 318,894.03 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,894.03 C449.0,894.03 449.0,640.16 580,640.16 L580,642.78 C449.0,642.78 449.0,896.64 318,896.64 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,896.64 C449.0,896.64 449.0,767.48 580,767.48 L580,770.29 C449.0,770.29 449.0,899.45 318,899.45 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,899.45 C449.0,899.45 449.0,844.97 580,844.97 L580,845.86 C449.0,845.86 449.0,900.34 318,900.34 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,900.34 C449.0,900.34 449.0,892.80 580,892.80 L580,893.78 C449.0,893.78 449.0,901.33 318,901.33 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,901.33 C449.0,901.33 449.0,951.41 580,951.41 L580,951.65 C449.0,951.65 449.0,901.57 318,901.57 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,901.57 C449.0,901.57 449.0,1052.97 580,1052.97 L580,1054.99 C449.0,1054.99 449.0,903.59 318,903.59 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,903.59 C449.0,903.59 449.0,1150.91 580,1150.91 L580,1151.33 C449.0,1151.33 449.0,904.01 318,904.01 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,904.01 C449.0,904.01 449.0,1218.81 580,1218.81 L580,1219.47 C449.0,1219.47 449.0,904.67 318,904.67 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,904.67 C449.0,904.67 449.0,1329.48 580,1329.48 L580,1329.90 C449.0,1329.90 449.0,905.09 318,905.09 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,934.59 C449.0,934.59 449.0,414.98 580,414.98 L580,425.31 C449.0,425.31 449.0,944.93 318,944.93 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,944.93 C449.0,944.93 449.0,567.78 580,567.78 L580,575.69 C449.0,575.69 449.0,952.84 318,952.84 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,952.84 C449.0,952.84 449.0,642.78 580,642.78 L580,646.65 C449.0,646.65 449.0,956.72 318,956.72 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,956.72 C449.0,956.72 449.0,770.29 580,770.29 L580,775.94 C449.0,775.94 449.0,962.37 318,962.37 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,962.37 C449.0,962.37 449.0,845.86 580,845.86 L580,848.12 C449.0,848.12 449.0,964.63 318,964.63 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,964.63 C449.0,964.63 449.0,893.78 580,893.78 L580,895.40 C449.0,895.40 449.0,966.24 318,966.24 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,966.24 C449.0,966.24 449.0,951.65 580,951.65 L580,952.46 C449.0,952.46 449.0,967.05 318,967.05 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,967.05 C449.0,967.05 449.0,1054.99 580,1054.99 L580,1055.80 C449.0,1055.80 449.0,967.86 318,967.86 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,967.86 C449.0,967.86 449.0,1151.33 580,1151.33 L580,1152.14 C449.0,1152.14 449.0,968.67 318,968.67 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,968.67 C449.0,968.67 449.0,1219.47 580,1219.47 L580,1220.92 C449.0,1220.92 449.0,970.12 318,970.12 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,970.12 C449.0,970.12 449.0,1329.90 580,1329.90 L580,1331.36 C449.0,1331.36 449.0,971.57 318,971.57 Z" fill="#7F77DD" fill-opacity="0.32"/>
+<path d="M318,1001.25 C449.0,1001.25 449.0,425.31 580,425.31 L580,440.33 C449.0,440.33 449.0,1016.27 318,1016.27 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1016.27 C449.0,1016.27 449.0,575.69 580,575.69 L580,577.14 C449.0,577.14 449.0,1017.73 318,1017.73 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1017.73 C449.0,1017.73 449.0,775.94 580,775.94 L580,776.59 C449.0,776.59 449.0,1018.37 318,1018.37 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1018.37 C449.0,1018.37 449.0,990.98 580,990.98 L580,1001.64 C449.0,1001.64 449.0,1029.03 318,1029.03 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1029.03 C449.0,1029.03 449.0,1055.80 580,1055.80 L580,1057.41 C449.0,1057.41 449.0,1030.65 318,1030.65 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1030.65 C449.0,1030.65 449.0,1082.62 580,1082.62 L580,1086.66 C449.0,1086.66 449.0,1034.68 318,1034.68 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1034.68 C449.0,1034.68 449.0,1152.14 580,1152.14 L580,1154.07 C449.0,1154.07 449.0,1036.62 318,1036.62 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1036.62 C449.0,1036.62 449.0,1220.92 580,1220.92 L580,1226.09 C449.0,1226.09 449.0,1041.79 318,1041.79 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1041.79 C449.0,1041.79 449.0,1331.36 580,1331.36 L580,1333.13 C449.0,1333.13 449.0,1043.57 318,1043.57 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1073.09 C449.0,1073.09 449.0,440.33 580,440.33 L580,448.66 C449.0,448.66 449.0,1081.42 318,1081.42 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1081.42 C449.0,1081.42 449.0,577.14 580,577.14 L580,580.90 C449.0,580.90 449.0,1085.18 318,1085.18 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1085.18 C449.0,1085.18 449.0,646.65 580,646.65 L580,647.90 C449.0,647.90 449.0,1086.42 318,1086.42 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1086.42 C449.0,1086.42 449.0,776.59 580,776.59 L580,780.62 C449.0,780.62 449.0,1090.45 318,1090.45 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1090.45 C449.0,1090.45 449.0,848.12 580,848.12 L580,849.39 C449.0,849.39 449.0,1091.72 318,1091.72 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1091.72 C449.0,1091.72 449.0,895.40 580,895.40 L580,896.20 C449.0,896.20 449.0,1092.53 318,1092.53 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1092.53 C449.0,1092.53 449.0,952.46 580,952.46 L580,952.86 C449.0,952.86 449.0,1092.92 318,1092.92 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1092.92 C449.0,1092.92 449.0,1001.64 580,1001.64 L580,1002.41 C449.0,1002.41 449.0,1093.69 318,1093.69 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1093.69 C449.0,1093.69 449.0,1057.41 580,1057.41 L580,1058.59 C449.0,1058.59 449.0,1094.87 318,1094.87 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1094.87 C449.0,1094.87 449.0,1154.07 580,1154.07 L580,1154.95 C449.0,1154.95 449.0,1095.74 318,1095.74 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1095.74 C449.0,1095.74 449.0,1226.09 580,1226.09 L580,1226.30 C449.0,1226.30 449.0,1095.95 318,1095.95 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1095.95 C449.0,1095.95 449.0,1333.13 580,1333.13 L580,1333.67 C449.0,1333.67 449.0,1096.49 318,1096.49 Z" fill="#888780" fill-opacity="0.32"/>
+<path d="M318,1126.02 C449.0,1126.02 449.0,448.66 580,448.66 L580,454.15 C449.0,454.15 449.0,1131.51 318,1131.51 Z" fill="#D85A30" fill-opacity="0.32"/>
+<path d="M318,1131.51 C449.0,1131.51 449.0,580.90 580,580.90 L580,589.30 C449.0,589.30 449.0,1139.91 318,1139.91 Z" fill="#D85A30" fill-opacity="0.32"/>
+<path d="M318,1139.91 C449.0,1139.91 449.0,647.90 580,647.90 L580,660.98 C449.0,660.98 449.0,1152.99 318,1152.99 Z" fill="#D85A30" fill-opacity="0.32"/>
+<path d="M318,1152.99 C449.0,1152.99 449.0,780.62 580,780.62 L580,796.12 C449.0,796.12 449.0,1168.50 318,1168.50 Z" fill="#D85A30" fill-opacity="0.32"/>
+<path d="M318,1168.50 C449.0,1168.50 449.0,849.39 580,849.39 L580,854.40 C449.0,854.40 449.0,1173.50 318,1173.50 Z" fill="#D85A30" fill-opacity="0.32"/>
+<path d="M318,1173.50 C449.0,1173.50 449.0,896.20 580,896.20 L580,910.57 C449.0,910.57 449.0,1187.87 318,1187.87 Z" fill="#D85A30" fill-opacity="0.32"/>
+<path d="M318,1187.87 C449.0,1187.87 449.0,952.86 580,952.86 L580,954.63 C449.0,954.63 449.0,1189.65 318,1189.65 Z" fill="#D85A30" fill-opacity="0.32"/>
+<path d="M318,1189.65 C449.0,1189.65 449.0,1154.95 580,1154.95 L580,1163.02 C449.0,1163.02 449.0,1197.73 318,1197.73 Z" fill="#D85A30" fill-opacity="0.32"/>
+<path d="M318,1197.73 C449.0,1197.73 449.0,1226.30 580,1226.30 L580,1254.89 C449.0,1254.89 449.0,1226.31 318,1226.31 Z" fill="#D85A30" fill-opacity="0.32"/>
+<path d="M318,1226.31 C449.0,1226.31 449.0,1333.67 580,1333.67 L580,1338.19 C449.0,1338.19 449.0,1230.83 318,1230.83 Z" fill="#D85A30" fill-opacity="0.32"/>
+<path d="M318,1260.51 C449.0,1260.51 449.0,910.57 580,910.57 L580,912.35 C449.0,912.35 449.0,1262.29 318,1262.29 Z" fill="#BA7517" fill-opacity="0.32"/>
+<path d="M318,1262.29 C449.0,1262.29 449.0,1058.59 580,1058.59 L580,1062.46 C449.0,1062.46 449.0,1266.17 318,1266.17 Z" fill="#BA7517" fill-opacity="0.32"/>
+<path d="M318,1266.17 C449.0,1266.17 449.0,1163.02 580,1163.02 L580,1193.06 C449.0,1193.06 449.0,1296.20 318,1296.20 Z" fill="#BA7517" fill-opacity="0.32"/>
+<path d="M318,1296.20 C449.0,1296.20 449.0,1254.89 580,1254.89 L580,1297.36 C449.0,1297.36 449.0,1338.68 318,1338.68 Z" fill="#BA7517" fill-opacity="0.32"/>
+<path d="M318,1338.68 C449.0,1338.68 449.0,1338.19 580,1338.19 L580,1364.52 C449.0,1364.52 449.0,1365.00 318,1365.00 Z" fill="#BA7517" fill-opacity="0.32"/>
+<path d="M598,230.00 C751.5,230.00 751.5,200.00 905,200.00 L905,211.63 C751.5,211.63 751.5,241.63 598,241.63 Z" fill="#378ADD" fill-opacity="0.38"/>
+<path d="M598,241.63 C751.5,241.63 751.5,222.63 905,222.63 L905,236.40 C751.5,236.40 751.5,255.40 598,255.40 Z" fill="#85B7EB" fill-opacity="0.38"/>
+<path d="M598,255.40 C751.5,255.40 751.5,247.40 905,247.40 L905,380.86 C751.5,380.86 751.5,388.86 598,388.86 Z" fill="#5F5E5A" fill-opacity="0.22"/>
+<path d="M598,388.86 C751.5,388.86 751.5,391.86 905,391.86 L905,404.23 C751.5,404.23 751.5,401.23 598,401.23 Z" fill="#D4537E" fill-opacity="0.45"/>
+<path d="M598,401.23 C751.5,401.23 751.5,415.23 905,415.23 L905,442.47 C751.5,442.47 751.5,428.47 598,428.47 Z" fill="#5F5E5A" fill-opacity="0.22"/>
+<path d="M598,428.47 C751.5,428.47 751.5,453.47 905,453.47 L905,479.13 C751.5,479.13 751.5,454.13 598,454.13 Z" fill="#5F5E5A" fill-opacity="0.22"/>
+<path d="M598,680.98 C751.5,680.98 751.5,786.01 905,786.01 L905,865.79 C751.5,865.79 751.5,760.76 598,760.76 Z" fill="#D4537E" fill-opacity="0.45"/>
+<path d="M598,760.76 C751.5,760.76 751.5,877.79 905,877.79 L905,896.29 C751.5,896.29 751.5,779.26 598,779.26 Z" fill="#ED93B1" fill-opacity="0.45"/>
+<path d="M598,779.26 C751.5,779.26 751.5,908.29 905,908.29 L905,922.40 C751.5,922.40 751.5,793.37 598,793.37 Z" fill="#ED93B1" fill-opacity="0.45"/>
+<path d="M598,793.37 C751.5,793.37 751.5,934.40 905,934.40 L905,937.64 C751.5,937.64 751.5,796.61 598,796.61 Z" fill="#ED93B1" fill-opacity="0.45"/>
+<path d="M598,474.15 C751.5,474.15 751.5,505.13 905,505.13 L905,550.67 C751.5,550.67 751.5,519.69 598,519.69 Z" fill="#444441" fill-opacity="0.22"/>
+<path d="M598,519.69 C751.5,519.69 751.5,560.67 905,560.67 L905,600.91 C751.5,600.91 751.5,559.93 598,559.93 Z" fill="#5F5E5A" fill-opacity="0.22"/>
+<path d="M598,559.93 C751.5,559.93 751.5,610.91 905,610.91 L905,640.12 C751.5,640.12 751.5,589.14 598,589.14 Z" fill="#5F5E5A" fill-opacity="0.22"/>
+<path d="M598,609.14 C751.5,609.14 751.5,666.12 905,666.12 L905,683.02 C751.5,683.02 751.5,626.04 598,626.04 Z" fill="#444441" fill-opacity="0.22"/>
+<path d="M598,626.04 C751.5,626.04 751.5,697.02 905,697.02 L905,712.10 C751.5,712.10 751.5,641.12 598,641.12 Z" fill="#5F5E5A" fill-opacity="0.22"/>
+<path d="M598,641.12 C751.5,641.12 751.5,726.10 905,726.10 L905,737.19 C751.5,737.19 751.5,652.22 598,652.22 Z" fill="#5F5E5A" fill-opacity="0.22"/>
+<path d="M598,652.22 C751.5,652.22 751.5,751.19 905,751.19 L905,760.01 C751.5,760.01 751.5,661.03 598,661.03 Z" fill="#5F5E5A" fill-opacity="0.22"/>
+<rect x="300" y="230.0" width="18" height="462.4" rx="2" fill="#1D9E75"/>
+<text x="288" y="469.2" font-size="24" text-anchor="end" fill="#1F1E1C">GKV-Beiträge <tspan font-weight="600">286</tspan></text>
+<rect x="300" y="721.9" width="18" height="12.0" rx="2" fill="#1D9E75"/>
+<text x="288" y="735.9" font-size="24" text-anchor="end" fill="#1F1E1C">Unfallvers. <tspan font-weight="600">7</tspan></text>
+<rect x="300" y="763.3" width="18" height="10.3" rx="2" fill="#1D9E75"/>
+<text x="288" y="776.5" font-size="24" text-anchor="end" fill="#1F1E1C">Rentenvers. <tspan font-weight="600">6</tspan></text>
+<rect x="300" y="803.2" width="18" height="51.4" rx="2" fill="#AFA9EC"/>
+<text x="288" y="836.9" font-size="24" text-anchor="end" fill="#1F1E1C">PKV übrige <tspan font-weight="600">32</tspan></text>
+<rect x="300" y="884.1" width="18" height="21.0" rx="2" fill="#7F77DD"/>
+<text x="288" y="902.6" font-size="24" text-anchor="end" fill="#1F1E1C">PKV Beamte <tspan font-weight="600">13</tspan></text>
+<rect x="300" y="934.6" width="18" height="37.1" rx="2" fill="#7F77DD"/>
+<text x="288" y="961.2" font-size="24" text-anchor="end" fill="#1F1E1C">Beihilfe <tspan font-weight="600">23</tspan></text>
+<rect x="300" y="1001.3" width="18" height="42.3" rx="2" fill="#888780"/>
+<text x="288" y="1030.4" font-size="22" text-anchor="end" fill="#1F1E1C">Staat (Steuern) <tspan font-weight="600">26</tspan></text>
+<rect x="300" y="1073.1" width="18" height="23.4" rx="2" fill="#888780"/>
+<text x="288" y="1092.8" font-size="22" text-anchor="end" fill="#1F1E1C">GKV-Zuschuss <tspan font-weight="600">14</tspan></text>
+<rect x="300" y="1126.0" width="18" height="105.0" rx="2" fill="#D85A30"/>
+<text x="288" y="1186.5" font-size="24" text-anchor="end" fill="#1F1E1C">Selbstzahler <tspan font-weight="600">65</tspan></text>
+<rect x="300" y="1260.5" width="18" height="104.5" rx="2" fill="#BA7517"/>
+<text x="288" y="1320.8" font-size="24" text-anchor="end" fill="#1F1E1C">Pflegevers. <tspan font-weight="600">65</tspan></text>
+<rect x="580" y="230.0" width="18" height="224.2" rx="2" fill="#5F5E5A"/>
+<text class="h" x="610" y="338.1" font-size="24" fill="#1F1E1C">Krankenhäuser <tspan font-weight="600">139</tspan></text>
+<text class="h" x="610" y="366.1" font-size="20" fill="#52514E">Ergebnis −0,6 %</text>
+<rect x="580" y="474.2" width="18" height="115.0" rx="2" fill="#5F5E5A"/>
+<text class="h" x="610" y="539.6" font-size="24" fill="#1F1E1C">Arztpraxen <tspan font-weight="600">71</tspan></text>
+<rect x="580" y="609.1" width="18" height="51.8" rx="2" fill="#5F5E5A"/>
+<text class="h" x="610" y="643.1" font-size="24" fill="#1F1E1C">Zahnarztpraxen <tspan font-weight="600">32</tspan></text>
+<rect x="580" y="681.0" width="18" height="115.6" rx="2" fill="#5F5E5A"/>
+<text class="h" x="610" y="734.8" font-size="24" fill="#1F1E1C">Apotheken <tspan font-weight="600">72</tspan></text>
+<text class="h" x="610" y="762.8" font-size="20" fill="#52514E">Ergebnis 4,4 %*</text>
+<rect x="580" y="816.6" width="18" height="38.0" rx="2" fill="#5F5E5A"/>
+<text class="h" x="610" y="843.6" font-size="24" fill="#1F1E1C">Heilmittelpraxen <tspan font-weight="600">24</tspan></text>
+<rect x="580" y="874.6" width="18" height="38.0" rx="2" fill="#5F5E5A"/>
+<text class="h" x="610" y="901.5" font-size="24" fill="#1F1E1C">Hilfsmittel, Optik <tspan font-weight="600">24</tspan></text>
+<rect x="580" y="932.5" width="18" height="22.3" rx="2" fill="#5F5E5A"/>
+<text class="h" x="610" y="951.7" font-size="24" fill="#1F1E1C">Reha <tspan font-weight="600">14</tspan></text>
+<rect x="580" y="974.8" width="18" height="27.6" rx="2" fill="#5F5E5A"/>
+<text class="h" x="610" y="996.6" font-size="24" fill="#1F1E1C">Rettung, ÖGD, Ausland <tspan font-weight="600">17</tspan></text>
+<rect x="580" y="1022.4" width="18" height="40.2" rx="2" fill="#5F5E5A"/>
+<text class="h" x="610" y="1050.5" font-size="24" fill="#1F1E1C">Verwaltung <tspan font-weight="600">25</tspan></text>
+<rect x="580" y="1082.6" width="18" height="4.0" rx="2" fill="#5F5E5A"/>
+<text class="h" x="610" y="1092.6" font-size="24" fill="#1F1E1C">Übrige Investitionen <tspan font-weight="600">2</tspan></text>
+<rect x="580" y="1132.7" width="18" height="60.4" rx="2" fill="#BA7517"/>
+<text class="h" x="610" y="1170.9" font-size="24" fill="#1F1E1C">Ambulante Pflege <tspan font-weight="600">37</tspan></text>
+<rect x="580" y="1213.1" width="18" height="84.3" rx="2" fill="#BA7517"/>
+<text class="h" x="610" y="1263.2" font-size="24" fill="#1F1E1C">Pflegeheime <tspan font-weight="600">52</tspan></text>
+<rect x="580" y="1317.4" width="18" height="47.6" rx="2" fill="#BA7517"/>
+<text class="h" x="610" y="1349.2" font-size="24" fill="#1F1E1C">Pflegegeld u. Sonstiges <tspan font-weight="600">30</tspan></text>
+<rect x="905" y="200.0" width="16" height="11.6" rx="2" fill="#378ADD"/>
+<text class="h" x="931" y="212.8" font-size="21" fill="#1F1E1C">Bau &amp; Großgeräte <tspan font-weight="600">7</tspan></text>
+<rect x="905" y="222.6" width="16" height="13.8" rx="2" fill="#85B7EB"/>
+<text class="h" x="931" y="236.5" font-size="21" fill="#1F1E1C">Gebäudebetrieb <tspan font-weight="600">9</tspan></text>
+<rect x="905" y="247.4" width="16" height="133.5" rx="2" fill="#5F5E5A"/>
+<text class="h" x="931" y="321.1" font-size="21" fill="#1F1E1C">Personal <tspan font-weight="600">83</tspan></text>
+<rect x="905" y="391.9" width="16" height="12.4" rx="2" fill="#D4537E"/>
+<text class="h" x="931" y="405.0" font-size="21" fill="#1F1E1C">Arzneimittel <tspan font-weight="600">8</tspan></text>
+<rect x="905" y="415.2" width="16" height="27.2" rx="2" fill="#5F5E5A"/>
+<text class="h" x="931" y="435.8" font-size="21" fill="#1F1E1C">Medizinbedarf <tspan font-weight="600">17</tspan></text>
+<rect x="905" y="453.5" width="16" height="25.7" rx="2" fill="#5F5E5A"/>
+<text class="h" x="931" y="473.3" font-size="21" fill="#1F1E1C">Sonst. Sachkosten <tspan font-weight="600">16</tspan></text>
+<rect x="905" y="786.0" width="16" height="79.8" rx="2" fill="#D4537E"/>
+<text class="h" x="931" y="832.9" font-size="21" fill="#1F1E1C">Pharmaindustrie <tspan font-weight="600">49</tspan></text>
+<rect x="905" y="877.8" width="16" height="18.5" rx="2" fill="#ED93B1"/>
+<text class="h" x="931" y="894.0" font-size="21" fill="#1F1E1C">Mehrwertsteuer <tspan font-weight="600">11</tspan></text>
+<rect x="905" y="908.3" width="16" height="14.1" rx="2" fill="#ED93B1"/>
+<text class="h" x="931" y="922.3" font-size="21" fill="#1F1E1C">Apotheken-Honorar <tspan font-weight="600">9</tspan></text>
+<rect x="905" y="934.4" width="16" height="3.2" rx="2" fill="#ED93B1"/>
+<text class="h" x="931" y="943.0" font-size="21" fill="#1F1E1C">Großhandel <tspan font-weight="600">2</tspan></text>
+<rect x="905" y="505.1" width="16" height="45.5" rx="2" fill="#444441"/>
+<text class="h" x="931" y="534.9" font-size="21" fill="#1F1E1C">Inhaber-Reinertrag <tspan font-weight="600">28</tspan></text>
+<rect x="905" y="560.7" width="16" height="40.2" rx="2" fill="#5F5E5A"/>
+<text class="h" x="931" y="587.8" font-size="21" fill="#1F1E1C">Personal <tspan font-weight="600">25</tspan></text>
+<rect x="905" y="610.9" width="16" height="29.2" rx="2" fill="#5F5E5A"/>
+<text class="h" x="931" y="632.5" font-size="21" fill="#1F1E1C">Praxisbetrieb <tspan font-weight="600">18</tspan></text>
+<rect x="905" y="666.1" width="16" height="16.9" rx="2" fill="#444441"/>
+<text class="h" x="931" y="681.6" font-size="21" fill="#1F1E1C">Inhaber-Reinertrag <tspan font-weight="600">10</tspan></text>
+<rect x="905" y="697.0" width="16" height="15.1" rx="2" fill="#5F5E5A"/>
+<text class="h" x="931" y="711.6" font-size="21" fill="#1F1E1C">Personal <tspan font-weight="600">9</tspan></text>
+<rect x="905" y="726.1" width="16" height="11.1" rx="2" fill="#5F5E5A"/>
+<text class="h" x="931" y="738.6" font-size="21" fill="#1F1E1C">Zahntechnik, Material <tspan font-weight="600">7</tspan></text>
+<rect x="905" y="751.2" width="16" height="8.8" rx="2" fill="#5F5E5A"/>
+<text class="h" x="931" y="762.6" font-size="21" fill="#1F1E1C">Praxisbetrieb <tspan font-weight="600">5</tspan></text>
+<rect x="912" y="952" width="256" height="162" rx="10" fill="#FBEAF0"/>
+<text x="928" y="986" font-size="20" font-weight="600" fill="#72243E">Arzneimittel gesamt 85</text>
+<text x="928" y="1024" font-size="19" fill="#72243E">Apotheken</text>
+<text x="1152" y="1024" font-size="19" font-weight="600" text-anchor="end" fill="#72243E">≈ 66</text>
+<text x="928" y="1054" font-size="19" fill="#72243E">Kliniken</text>
+<text x="1152" y="1054" font-size="19" font-weight="600" text-anchor="end" fill="#72243E">≈ 8–10</text>
+<text x="928" y="1084" font-size="19" fill="#72243E">Praxen, Pflege</text>
+<text x="1152" y="1084" font-size="19" font-weight="600" text-anchor="end" fill="#72243E">≈ 10</text>
+<text x="928" y="1102" font-size="15" fill="#993556">Endpreise inkl. MwSt. (Destatis)</text>
+<path d="M44,803.2 H36 V905.1 H44" fill="none" stroke="#534AB7" stroke-width="2"/>
+<text transform="translate(29,854.1) rotate(-90)" font-size="17" font-weight="600" text-anchor="middle" fill="#534AB7">PKV ≈ 45</text>
+<path d="M44,934.6 H36 V1096.5 H44" fill="none" stroke="#444441" stroke-width="2"/>
+<text transform="translate(29,1015.5) rotate(-90)" font-size="17" font-weight="600" text-anchor="middle" fill="#444441">Steuern ≈ 64</text>
+<line x1="60" y1="1402" x2="1140" y2="1402" stroke="#E1E0D9" stroke-width="1.5"/>
+<text x="60" y="1436" font-size="16.5" fill="#898781">Daten: Destatis (dl-de/by-2-0), ABDA, DKG u. a.; eigene Berechnung, Ströme teils geschätzt · Grafik: Dr. Florian Rauser, CC BY 4.0</text>
+<text x="60" y="1466" font-size="18" font-weight="600" fill="#52514E">Daten, Methodik &amp; Quellen: github.com/unverhandelbar/sharepics</text>
+</svg>

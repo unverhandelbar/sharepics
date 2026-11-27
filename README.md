@@ -1,8 +1,26 @@
-# sharepics
-Daten, Methodik & Quellen zu Sharepics
+# Sharepics – offene Daten zu meinen Grafiken
 
-## Sharepics
+Hier liegen die Daten, Berechnungen und Quellen zu Grafiken, die ich auf LinkedIn veröffentliche. Jede Grafik hat einen eigenen Ordner mit:
 
-| Ordner | Thema |
+- **README** – Datenbasis: was amtlich ist, was aus anderen Primärquellen stammt und was ich geschätzt habe
+- **daten/** – die Zahlen als CSV
+- **Skript** – damit entsteht die Grafik; jeder kann nachrechnen
+- **grafik/** – PNG, SVG und PDF
+
+## Grafiken
+
+| Grafik | Ordner |
 |---|---|
-| [ee-zubau-prognosen](ee-zubau-prognosen/) | Unbeirrbarer Pessimismus – IEA-Prognosen vs. tatsächlicher Zubau erneuerbarer Stromkapazität (Fortschreibung der Economist-Grafik bis WEO 2025) |
+| Wohin fließen 538 Mrd. € für Gesundheit? (Deutschland 2024) | [gesundheitsausgaben-2024](gesundheitsausgaben-2024/) |
+| Unbeirrbarer Pessimismus – IEA-Prognosen vs. tatsächlicher Zubau erneuerbarer Stromkapazität (Fortschreibung der Economist-Grafik bis WEO 2025) | [ee-zubau-prognosen](ee-zubau-prognosen/) |
+
+## Lizenz
+
+Grafiken, Texte und eigene Berechnungen: **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)** – Nutzung und Bearbeitung frei, auch kommerziell, mit Namensnennung:
+„Dr. Florian Rauser, CC BY 4.0, github.com/unverhandelbar/sharepics“.
+
+Fremddaten behalten ihre Lizenz, insbesondere Daten des Statistischen Bundesamts: Datenlizenz Deutschland – Namensnennung – Version 2.0 ([dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0)). Details in der Datei [LICENSE](LICENSE) und im README der jeweiligen Grafik.
+
+## Hinweis
+
+Privates Projekt. Die Grafiken geben nicht die Position meines Arbeitgebers wieder. Hinweise auf Fehler gern als [Issue](../../issues).

@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1820" viewBox="0 0 1240 1820" font-family="Inter, sans-serif">
+<rect width="1240" height="1820" fill="#FFFFFF"/>
+<text x="70" y="100" font-size="40" font-weight="600" fill="#1F1E1C">Datenbasis zur Grafik „Wohin fließen 538 Mrd. €</text>
+<text x="70" y="148" font-size="40" font-weight="600" fill="#1F1E1C">für Gesundheit?“</text>
+<text x="70" y="192" font-size="22" fill="#52514E">Deutschland 2024 · Werte in Mrd. € · welche Zahl amtlich ist und welche geschätzt</text>
+<rect x="70" y="218" width="105" height="30" rx="15" fill="#E1F5EE"/>
+<text x="122.5" y="239" font-size="17" font-weight="600" fill="#0F6E56" text-anchor="middle">amtlich</text>
+<rect x="189" y="218" width="160" height="30" rx="15" fill="#E6F1FB"/>
+<text x="269.0" y="239" font-size="17" font-weight="600" fill="#185FA5" text-anchor="middle">Primärquelle</text>
+<rect x="363" y="218" width="127" height="30" rx="15" fill="#FAEEDA"/>
+<text x="426.5" y="239" font-size="17" font-weight="600" fill="#854F0B" text-anchor="middle">geschätzt</text>
+<text x="510" y="239" font-size="16" fill="#898781">Primärquelle = Verbände, Gutachten, Fachberichte</text>
+<text x="70" y="290" font-size="16" font-weight="600" fill="#898781">Position</text>
+<text x="816" y="290" font-size="16" font-weight="600" fill="#898781" text-anchor="end">Wert</text>
+<text x="830" y="290" font-size="16" font-weight="600" fill="#898781">Quelle / Methode</text>
+<text x="70" y="344" font-size="21" font-weight="600" fill="#1F1E1C">Wer zahlt (links)</text>
+<line x1="70" y1="356" x2="1170" y2="356" stroke="#1F1E1C" stroke-width="1.5"/>
+<rect x="70" y="364" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="378" font-size="17" fill="#1F1E1C">GKV gesamt (davon Beiträge ≈ 286)</text>
+<text x="816" y="378" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">300,8</text>
+<text x="830" y="378" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="387" x2="1170" y2="387" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="395" width="10" height="15" rx="2" fill="#185FA5"/>
+<text x="92" y="409" font-size="17" fill="#1F1E1C">GKV-Bundeszuschuss</text>
+<text x="816" y="409" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">14,5</text>
+<text x="830" y="409" font-size="14.5" fill="#52514E">BAS, Schätzerkreis 10/2024</text>
+<line x1="70" y1="418" x2="1170" y2="418" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="426" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="440" font-size="17" fill="#1F1E1C">Soziale Pflegeversicherung</text>
+<text x="816" y="440" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">64,7</text>
+<text x="830" y="440" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="449" x2="1170" y2="449" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="457" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="471" font-size="17" fill="#1F1E1C">Private Krankenversicherung</text>
+<text x="816" y="471" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">44,8</text>
+<text x="830" y="471" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="480" x2="1170" y2="480" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="488" width="10" height="15" rx="2" fill="#854F0B"/>
+<text x="92" y="502" font-size="17" fill="#1F1E1C">   davon für Beihilfeberechtigte</text>
+<text x="816" y="502" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">≈ 13</text>
+<text x="830" y="502" font-size="14.5" fill="#52514E">aus Beihilfe-Anteil (≈ 64 %) abgeleitet</text>
+<line x1="70" y1="511" x2="1170" y2="511" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="519" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="533" font-size="17" fill="#1F1E1C">Beihilfe (Destatis: „Arbeitgeber“)</text>
+<text x="816" y="533" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">23,0</text>
+<text x="830" y="533" font-size="14.5" fill="#52514E">Destatis GAR; WD 6-038/25: 23,2</text>
+<line x1="70" y1="542" x2="1170" y2="542" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="550" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="564" font-size="17" fill="#1F1E1C">Staat (öffentliche Haushalte)</text>
+<text x="816" y="564" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">26,2</text>
+<text x="830" y="564" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="573" x2="1170" y2="573" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="581" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="595" font-size="17" fill="#1F1E1C">Selbstzahler (private Haushalte)</text>
+<text x="816" y="595" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">65,0</text>
+<text x="830" y="595" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="604" x2="1170" y2="604" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="612" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="626" font-size="17" fill="#1F1E1C">Unfall- / Rentenversicherung</text>
+<text x="816" y="626" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">7,4 / 6,4</text>
+<text x="830" y="626" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="635" x2="1170" y2="635" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="643" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="657" font-size="17" fill="#1F1E1C">Steuern direkt (Staat + Beihilfe + Zuschuss)</text>
+<text x="816" y="657" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">≈ 64</text>
+<text x="830" y="657" font-size="14.5" fill="#52514E">Summe der Zeilen oben</text>
+<line x1="70" y1="666" x2="1170" y2="666" stroke="#E1E0D9" stroke-width="1"/>
+<text x="70" y="706" font-size="21" font-weight="600" fill="#1F1E1C">Wer erhält (Mitte)</text>
+<line x1="70" y1="718" x2="1170" y2="718" stroke="#1F1E1C" stroke-width="1.5"/>
+<rect x="70" y="726" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="740" font-size="17" fill="#1F1E1C">Krankenhäuser (laufend)</text>
+<text x="816" y="740" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">131,6</text>
+<text x="830" y="740" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="749" x2="1170" y2="749" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="757" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="771" font-size="17" fill="#1F1E1C">Arztpraxen / Zahnarztpraxen</text>
+<text x="816" y="771" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">71,2 / 32,1</text>
+<text x="830" y="771" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="780" x2="1170" y2="780" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="788" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="802" font-size="17" fill="#1F1E1C">Apotheken</text>
+<text x="816" y="802" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">71,6</text>
+<text x="830" y="802" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="811" x2="1170" y2="811" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="819" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="833" font-size="17" fill="#1F1E1C">Heilmittel / Hilfsmittel, Optik</text>
+<text x="816" y="833" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">23,5 / 23,5</text>
+<text x="830" y="833" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="842" x2="1170" y2="842" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="850" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="864" font-size="17" fill="#1F1E1C">Ambulante Pflege / Pflegeheime</text>
+<text x="816" y="864" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">37,4 / 52,2</text>
+<text x="830" y="864" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="873" x2="1170" y2="873" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="881" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="895" font-size="17" fill="#1F1E1C">Pflegegeld u. Sonstiges / Verwaltung</text>
+<text x="816" y="895" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">29,5 / 24,9</text>
+<text x="830" y="895" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="904" x2="1170" y2="904" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="912" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="926" font-size="17" fill="#1F1E1C">Reha / Rettung, ÖGD, Ausland</text>
+<text x="816" y="926" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">13,8 / 17,1</text>
+<text x="830" y="926" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="935" x2="1170" y2="935" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="943" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="957" font-size="17" fill="#1F1E1C">Investitionen gesamt</text>
+<text x="816" y="957" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">9,7</text>
+<text x="830" y="957" font-size="14.5" fill="#52514E">Destatis GAR 2024</text>
+<line x1="70" y1="966" x2="1170" y2="966" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="974" width="10" height="15" rx="2" fill="#854F0B"/>
+<text x="92" y="988" font-size="17" fill="#1F1E1C">   davon Kliniken (Bau &amp; Großgeräte)</text>
+<text x="816" y="988" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">≈ 7</text>
+<text x="830" y="988" font-size="14.5" fill="#52514E">KHG-Förderung 4,24 (DKG) + Rest geschätzt</text>
+<line x1="70" y1="997" x2="1170" y2="997" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="1005" width="10" height="15" rx="2" fill="#854F0B"/>
+<text x="92" y="1019" font-size="17" fill="#1F1E1C">Einzelströme Zahler → Einrichtungen</text>
+<text x="816" y="1019" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">–</text>
+<text x="830" y="1019" font-size="14.5" fill="#52514E">Kreuztabelle nicht frei; auf amtl. Summen abgeglichen</text>
+<line x1="70" y1="1028" x2="1170" y2="1028" stroke="#E1E0D9" stroke-width="1"/>
+<text x="70" y="1068" font-size="21" font-weight="600" fill="#1F1E1C">Aufteilungen (rechts)</text>
+<line x1="70" y1="1080" x2="1170" y2="1080" stroke="#1F1E1C" stroke-width="1.5"/>
+<rect x="70" y="1088" width="10" height="15" rx="2" fill="#854F0B"/>
+<text x="92" y="1102" font-size="17" fill="#1F1E1C">Kliniken: Personal / Gebäudebetrieb</text>
+<text x="816" y="1102" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">83 / 9</text>
+<text x="830" y="1102" font-size="14.5" fill="#52514E">Anteile Kostennachweis Thüringen 2024</text>
+<line x1="70" y1="1111" x2="1170" y2="1111" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="1119" width="10" height="15" rx="2" fill="#854F0B"/>
+<text x="92" y="1133" font-size="17" fill="#1F1E1C">Kliniken: Arzneimittel / Medizinbedarf / Sonst.</text>
+<text x="816" y="1133" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">8 / 17 / 16</text>
+<text x="830" y="1133" font-size="14.5" fill="#52514E">Anteile Kostennachweis Thüringen 2024</text>
+<line x1="70" y1="1142" x2="1170" y2="1142" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="1150" width="10" height="15" rx="2" fill="#854F0B"/>
+<text x="92" y="1164" font-size="17" fill="#1F1E1C">Arztpraxen: Reinertrag / Personal / Betrieb</text>
+<text x="816" y="1164" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">28 / 25 / 18</text>
+<text x="830" y="1164" font-size="14.5" fill="#52514E">Reinertrag-Quote Destatis; Kostenanteile geschätzt</text>
+<line x1="70" y1="1173" x2="1170" y2="1173" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="1181" width="10" height="15" rx="2" fill="#854F0B"/>
+<text x="92" y="1195" font-size="17" fill="#1F1E1C">Zahnarztpraxen: Reinertrag / Personal / Labor / Betrieb</text>
+<text x="816" y="1195" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">10 / 9 / 7 / 5</text>
+<text x="830" y="1195" font-size="14.5" fill="#52514E">Destatis-Quote; Struktur KZBV-Jahrbuch</text>
+<line x1="70" y1="1204" x2="1170" y2="1204" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="1212" width="10" height="15" rx="2" fill="#854F0B"/>
+<text x="92" y="1226" font-size="17" fill="#1F1E1C">Apotheken: Hersteller / MwSt. / Apotheke / Großhandel</text>
+<text x="816" y="1226" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">49 / 11 / 9 / 2</text>
+<text x="830" y="1226" font-size="14.5" fill="#52514E">ABDA-Anteile (GKV 2024) auf Gesamt</text>
+<line x1="70" y1="1235" x2="1170" y2="1235" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="1243" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="1257" font-size="17" fill="#1F1E1C">Arzneimittel insgesamt (Endpreise)</text>
+<text x="816" y="1257" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">85,1</text>
+<text x="830" y="1257" font-size="14.5" fill="#52514E">Destatis GAR 2024, nach Leistungsart</text>
+<line x1="70" y1="1266" x2="1170" y2="1266" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="1274" width="10" height="15" rx="2" fill="#854F0B"/>
+<text x="92" y="1288" font-size="17" fill="#1F1E1C">   davon Apotheken / Kliniken / übrige</text>
+<text x="816" y="1288" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">66 / 8–10 / 10</text>
+<text x="830" y="1288" font-size="14.5" fill="#52514E">Überleitung, geschätzt</text>
+<line x1="70" y1="1297" x2="1170" y2="1297" stroke="#E1E0D9" stroke-width="1"/>
+<text x="70" y="1337" font-size="21" font-weight="600" fill="#1F1E1C">Ergebnisse 2024 (in % der Einnahmen)</text>
+<line x1="70" y1="1349" x2="1170" y2="1349" stroke="#1F1E1C" stroke-width="1.5"/>
+<rect x="70" y="1357" width="10" height="15" rx="2" fill="#185FA5"/>
+<text x="92" y="1371" font-size="17" fill="#1F1E1C">Krankenhäuser: Jahresergebnis</text>
+<text x="816" y="1371" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">−0,6 %</text>
+<text x="830" y="1371" font-size="14.5" fill="#52514E">Krankenhaus Rating Report 2026</text>
+<line x1="70" y1="1380" x2="1170" y2="1380" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="1388" width="10" height="15" rx="2" fill="#185FA5"/>
+<text x="92" y="1402" font-size="17" fill="#1F1E1C">Apotheken: Betriebsergebnis vor Steuern*</text>
+<text x="816" y="1402" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">4,4 %</text>
+<text x="830" y="1402" font-size="14.5" fill="#52514E">ABDA-Wirtschaftsbericht 2025</text>
+<line x1="70" y1="1411" x2="1170" y2="1411" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="1419" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="1433" font-size="17" fill="#1F1E1C">Arzt- / Zahnarztpraxen: Reinertrag*</text>
+<text x="816" y="1433" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">40 % / 33 %</text>
+<text x="830" y="1433" font-size="14.5" fill="#52514E">Destatis, Kostenstrukturerhebung 2024</text>
+<line x1="70" y1="1442" x2="1170" y2="1442" stroke="#E1E0D9" stroke-width="1"/>
+<text x="70" y="1482" font-size="21" font-weight="600" fill="#1F1E1C">Bezugsgrößen</text>
+<line x1="70" y1="1494" x2="1170" y2="1494" stroke="#1F1E1C" stroke-width="1.5"/>
+<rect x="70" y="1502" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="1516" font-size="17" fill="#1F1E1C">Gesundheitsausgaben gesamt</text>
+<text x="816" y="1516" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">538,2</text>
+<text x="830" y="1516" font-size="14.5" fill="#52514E">Destatis GAR 2024 (vorläufig)</text>
+<line x1="70" y1="1525" x2="1170" y2="1525" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="1533" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="1547" font-size="17" fill="#1F1E1C">BIP 2024 / Anteil Gesundheit</text>
+<text x="816" y="1547" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">4.386,9 / 12,3 %</text>
+<text x="830" y="1547" font-size="14.5" fill="#52514E">Destatis VGR, Stand 2026</text>
+<line x1="70" y1="1556" x2="1170" y2="1556" stroke="#E1E0D9" stroke-width="1"/>
+<rect x="70" y="1564" width="10" height="15" rx="2" fill="#0F6E56"/>
+<text x="92" y="1578" font-size="17" fill="#1F1E1C">Konsum (privat + Staat) / Anteil lfd. Ausgaben</text>
+<text x="816" y="1578" font-size="17" font-weight="600" fill="#1F1E1C" text-anchor="end">3.313 / 15,9 %</text>
+<text x="830" y="1578" font-size="14.5" fill="#52514E">Destatis VGR; eigene Rechnung</text>
+<line x1="70" y1="1587" x2="1170" y2="1587" stroke="#E1E0D9" stroke-width="1"/>
+<text x="70" y="1621" font-size="15" fill="#52514E">* Enthält das Einkommen der Inhaber vor Steuern und vor deren Alters- und Krankenvorsorge; Praxen haben oft mehrere Inhaber.</text>
+<text x="70" y="1645" font-size="15" fill="#52514E">Nicht enthalten: Krankengeld und andere Einkommensleistungen (139 Mrd. €), Forschung, Ausbildung. Langzeitpflege zählt nach</text>
+<text x="70" y="1669" font-size="15" fill="#52514E">OECD-Abgrenzung zu den Gesundheitsausgaben. Vom PKV-Anteil der Beamten zahlen diese die Prämien aus dem Netto (keine Steuern).</text>
+<text x="70" y="1693" font-size="15" fill="#52514E">GAR = Gesundheitsausgabenrechnung · VGR = Volkswirtschaftliche Gesamtrechnungen · WD = Wiss. Dienste des Bundestags</text>
+<line x1="70" y1="1740" x2="1170" y2="1740" stroke="#E1E0D9" stroke-width="1.5"/>
+<text x="70" y="1774" font-size="17" fill="#898781">Stand 27.11.2026 · Dr. Florian Rauser · CC BY 4.0 · github.com/unverhandelbar/sharepics</text>
+</svg>

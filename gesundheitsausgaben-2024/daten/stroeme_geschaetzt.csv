@@ -1,0 +1,91 @@
+von,nach,mrd_eur
+GKV-Beiträge,Krankenhäuser,101.84
+GKV-Beiträge,Arztpraxen,45.97
+GKV-Beiträge,Zahnarztpraxen,15.23
+GKV-Beiträge,Apotheken,49.3
+GKV-Beiträge,Heilmittelpraxen,15.51
+GKV-Beiträge,"Hilfsmittel, Optik",9.8
+GKV-Beiträge,Reha,4.85
+GKV-Beiträge,"Rettung, ÖGD, Ausland",9.42
+GKV-Beiträge,Verwaltung,14.37
+GKV-Beiträge,Ambulante Pflege,10.66
+GKV-Beiträge,Pflegeheime,2.57
+GKV-Beiträge,Pflegegeld u. Sonstiges,6.57
+GKV-Zuschuss,Krankenhäuser,5.16
+GKV-Zuschuss,Arztpraxen,2.33
+GKV-Zuschuss,Zahnarztpraxen,0.77
+GKV-Zuschuss,Apotheken,2.5
+GKV-Zuschuss,Heilmittelpraxen,0.79
+GKV-Zuschuss,"Hilfsmittel, Optik",0.5
+GKV-Zuschuss,Reha,0.25
+GKV-Zuschuss,"Rettung, ÖGD, Ausland",0.48
+GKV-Zuschuss,Verwaltung,0.73
+GKV-Zuschuss,Ambulante Pflege,0.54
+GKV-Zuschuss,Pflegeheime,0.13
+GKV-Zuschuss,Pflegegeld u. Sonstiges,0.33
+Selbstzahler,Krankenhäuser,3.4
+Selbstzahler,Arztpraxen,5.2
+Selbstzahler,Zahnarztpraxen,8.1
+Selbstzahler,Apotheken,9.6
+Selbstzahler,Heilmittelpraxen,3.1
+Selbstzahler,"Hilfsmittel, Optik",8.9
+Selbstzahler,Reha,1.1
+Selbstzahler,Ambulante Pflege,5.0
+Selbstzahler,Pflegeheime,17.7
+Selbstzahler,Pflegegeld u. Sonstiges,2.8
+Pflegevers.,"Hilfsmittel, Optik",1.1
+Pflegevers.,Verwaltung,2.4
+Pflegevers.,Ambulante Pflege,18.6
+Pflegevers.,Pflegeheime,26.3
+Pflegevers.,Pflegegeld u. Sonstiges,16.3
+PKV übrige,Krankenhäuser,7.52
+PKV übrige,Arztpraxen,7.52
+PKV übrige,Zahnarztpraxen,3.98
+PKV übrige,Apotheken,4.26
+PKV übrige,Heilmittelpraxen,1.35
+PKV übrige,"Hilfsmittel, Optik",1.49
+PKV übrige,Reha,0.35
+PKV übrige,Verwaltung,3.05
+PKV übrige,Ambulante Pflege,0.64
+PKV übrige,Pflegeheime,0.99
+PKV übrige,Pflegegeld u. Sonstiges,0.64
+PKV Beamte,Krankenhäuser,3.08
+PKV Beamte,Arztpraxen,3.08
+PKV Beamte,Zahnarztpraxen,1.62
+PKV Beamte,Apotheken,1.74
+PKV Beamte,Heilmittelpraxen,0.55
+PKV Beamte,"Hilfsmittel, Optik",0.61
+PKV Beamte,Reha,0.15
+PKV Beamte,Verwaltung,1.25
+PKV Beamte,Ambulante Pflege,0.26
+PKV Beamte,Pflegeheime,0.41
+PKV Beamte,Pflegegeld u. Sonstiges,0.26
+Staat (Steuern),Krankenhäuser,9.3
+Staat (Steuern),Arztpraxen,0.9
+Staat (Steuern),Apotheken,0.4
+Staat (Steuern),"Rettung, ÖGD, Ausland",6.6
+Staat (Steuern),Verwaltung,1.0
+Staat (Steuern),Übrige Investitionen,2.5
+Staat (Steuern),Ambulante Pflege,1.2
+Staat (Steuern),Pflegeheime,3.2
+Staat (Steuern),Pflegegeld u. Sonstiges,1.1
+Beihilfe,Krankenhäuser,6.4
+Beihilfe,Arztpraxen,4.9
+Beihilfe,Zahnarztpraxen,2.4
+Beihilfe,Apotheken,3.5
+Beihilfe,Heilmittelpraxen,1.4
+Beihilfe,"Hilfsmittel, Optik",1.0
+Beihilfe,Reha,0.5
+Beihilfe,Verwaltung,0.5
+Beihilfe,Ambulante Pflege,0.5
+Beihilfe,Pflegeheime,0.9
+Beihilfe,Pflegegeld u. Sonstiges,0.9
+Unfallvers.,Krankenhäuser,2.1
+Unfallvers.,Arztpraxen,1.4
+Unfallvers.,Heilmittelpraxen,0.7
+Unfallvers.,Reha,1.0
+Unfallvers.,"Rettung, ÖGD, Ausland",0.6
+Unfallvers.,Verwaltung,1.0
+Rentenvers.,Reha,5.5
+Rentenvers.,Verwaltung,0.5
+Rentenvers.,Pflegegeld u. Sonstiges,0.3

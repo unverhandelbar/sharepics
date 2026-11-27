@@ -1,0 +1,14 @@
+name,mrd_eur,pflege
+Krankenhäuser,138.8,False
+Arztpraxen,71.2,False
+Zahnarztpraxen,32.1,False
+Apotheken,71.6,False
+Heilmittelpraxen,23.5,False
+"Hilfsmittel, Optik",23.5,False
+Reha,13.8,False
+"Rettung, ÖGD, Ausland",17.1,False
+Verwaltung,24.9,False
+Übrige Investitionen,2.5,False
+Ambulante Pflege,37.4,True
+Pflegeheime,52.2,True
+Pflegegeld u. Sonstiges,29.5,True
