@@ -51,7 +51,7 @@ for txt, x0, y0, ha in [("2022", 2021.5, 362, "right"), ("2023", 2022.5, 580, "r
                         ("2024", 2023.4, 712, "right"), ("2025", 2024.4, 828, "right")]:
     ax.text(x0, y0, txt, fontsize=16, color=MUTED, fontweight="bold", ha=ha, va="center", zorder=8)
 
-ax.text(2026.3, 692, "Prognose 2026", fontsize=17, color=RED, fontweight="bold", ha="left", va="top")
+ax.text(2026.5, 722, "Prognose\n2026", fontsize=17, color=RED, fontweight="bold", ha="left", va="top")
 ax.text(2016.5, 470, "Ist", fontsize=26, color=RED, fontweight="bold", ha="center")
 ax.text(2033.5, 470, "Prognosen†", fontsize=26, color=MUTED, fontweight="bold", ha="center")
 

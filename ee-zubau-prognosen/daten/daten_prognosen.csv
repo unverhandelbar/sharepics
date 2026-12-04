@@ -70,11 +70,11 @@ weo2024,fortschreibung_weo,2040,776,
 weo2025,fortschreibung_weo,2025,800,"WEO 2025 CPS, Tab. A.3a S. 418; Start = Ist 2025"
 weo2025,fortschreibung_weo,2035,702,
 weo2025,fortschreibung_weo,2040,603,
-weo2026,fortschreibung_weo,2026,712,"WEO 2026 CPS, Tab. A.3a S. 456; Start = IEA-Prognose 2026 (Renewables 2026, -11 %)"
+weo2026,fortschreibung_weo,2026,733,"WEO 2026 CPS, Tab. A.3a S. 456; Start = IEA-Prognose 2026 (Renewables 2026: 733 GW)"
 weo2026,fortschreibung_weo,2035,715,
 weo2026,fortschreibung_weo,2040,689,
 pruef_weo2023,fortschreibung_weo,2023,564,"NUR PRÜFUNG, nicht geplottet: WEO 2023 STEPS Tab. A.3a; Vergleich mit digitalisierter Economist-Linie p2023 (624/643/630)"
 pruef_weo2023,fortschreibung_weo,2030,623,
 pruef_weo2023,fortschreibung_weo,2035,668,
 pruef_weo2023,fortschreibung_weo,2040,603,
-prognose2026,aktuelle_jahresprognose,2026,712,"IEA Renewables 2026: -11 % ggü. 2025 -> 800 x 0,89 (eigene Berechnung); analog 'Prognose 2024' der Vorlage"
+prognose2026,aktuelle_jahresprognose,2026,733,"IEA Renewables 2026, Kap. 1: Rückgang um 11 % auf 733 GW (amtlich); analog 'Prognose 2024' der Vorlage"
