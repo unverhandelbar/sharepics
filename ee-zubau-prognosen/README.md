@@ -55,4 +55,4 @@ Im STEPS-Vergleich bleibt das Niveau über die Jahrgänge 2024–2026 weitgehend
 - IEA (2026), Global Energy Review 2026; Renewables 2026 (CC BY 4.0)
 - The Economist (2024), „Unshakable pessimism“, Quelle IEA
 
-Grafik: Dr. Florian Rauser, CC BY-NC 4.0; kommerzielle Nutzung auf Anfrage. Siehe [LICENSE](../LICENSE).
+Grafik: Dr. Florian Rauser, CC BY 4.0

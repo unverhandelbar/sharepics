@@ -222,6 +222,6 @@
 <path d="M44,934.6 H36 V1096.5 H44" fill="none" stroke="#444441" stroke-width="2"/>
 <text transform="translate(29,1015.5) rotate(-90)" font-size="17" font-weight="600" text-anchor="middle" fill="#444441">Steuern ≈ 64</text>
 <line x1="60" y1="1402" x2="1140" y2="1402" stroke="#E1E0D9" stroke-width="1.5"/>
-<text x="60" y="1436" font-size="16.5" fill="#898781">Daten: Destatis (dl-de/by-2-0), ABDA, DKG u. a.; eigene Berechnung, Ströme teils geschätzt · Grafik: Dr. Florian Rauser, CC BY-NC 4.0</text>
+<text x="60" y="1436" font-size="16.5" fill="#898781">Daten: Destatis (dl-de/by-2-0), ABDA, DKG u. a.; eigene Berechnung, Ströme teils geschätzt · Grafik: Dr. Florian Rauser, CC BY 4.0</text>
 <text x="60" y="1466" font-size="18" font-weight="600" fill="#52514E">Daten, Methodik &amp; Quellen: github.com/unverhandelbar/sharepics</text>
 </svg>

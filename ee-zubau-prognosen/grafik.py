@@ -76,7 +76,7 @@ fig.text(0.07, 0.835, "Erneuerbare Energien weltweit*,\njährlicher Kapazitätsz
 fig.text(0.07, 0.122, "* Solar, Wind, Wasserkraft, Bioenergie, Geothermie, Meeresenergie\n"
          "† Szenario bestehender Politiken, untere Schätzung (2020–24 STEPS, 2025 CPS); ohne WEO 2026",
          fontsize=15, color=MUTED, va="top", linespacing=1.45)
-fig.text(0.07, 0.045, "Daten: IEA (CC BY 4.0, WEO-Annex CC BY-NC-SA 4.0), Vorlage The Economist 2024; eigene Berechnung · Grafik: Dr. Florian Rauser, CC BY-NC 4.0",
+fig.text(0.07, 0.045, "Daten: IEA (CC BY 4.0, WEO-Annex CC BY-NC-SA 4.0), Vorlage The Economist 2024; eigene Berechnung · Grafik: Dr. Florian Rauser, CC BY 4.0",
          fontsize=10.2, color=INK, va="bottom")
 fig.text(0.07, 0.022, "Daten, Methodik & Quellen: github.com/unverhandelbar/sharepics", fontsize=10.2, color=INK, va="bottom")
 
