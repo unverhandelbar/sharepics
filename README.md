@@ -1,5 +1,5 @@
 # sharepics
-Daten, Methodik &amp; Quellen zu Sharepics
+Daten, Methodik & Quellen zu Sharepics
 
 ## Sharepics
 
