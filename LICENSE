@@ -1,12 +1,16 @@
 Grafiken, Texte und eigene Berechnungen in diesem Repository
 © Dr. Florian Rauser
 
-Lizenz: Creative Commons Namensnennung 4.0 International (CC BY 4.0)
-Lizenztext: https://creativecommons.org/licenses/by/4.0/legalcode.de
-Kurzfassung: https://creativecommons.org/licenses/by/4.0/deed.de
+Lizenz: Creative Commons Namensnennung – Nicht kommerziell 4.0 International (CC BY-NC 4.0)
+Lizenztext: https://creativecommons.org/licenses/by-nc/4.0/legalcode.de
+Kurzfassung: https://creativecommons.org/licenses/by-nc/4.0/deed.de
 
-Namensnennung bei Weiterverwendung:
-„Dr. Florian Rauser, CC BY 4.0, github.com/unverhandelbar/sharepics“
+Erlaubt: nicht-kommerzielle Nutzung, Weitergabe und Bearbeitung mit Namensnennung:
+„Dr. Florian Rauser, CC BY-NC 4.0, github.com/unverhandelbar/sharepics“
+
+Kommerzielle Nutzung und alle anderen Nutzungen, die über CC BY-NC 4.0 hinausgehen,
+nur nach vorheriger Anfrage und Zustimmung. Anfragen über LinkedIn
+(https://www.linkedin.com/in/dr-florian-rauser/) oder als Issue in diesem Repository.
 
 Ausgenommen sind Daten Dritter. Sie unterliegen den Bedingungen ihrer Herausgeber, insbesondere:
 
@@ -14,6 +18,12 @@ Ausgenommen sind Daten Dritter. Sie unterliegen den Bedingungen ihrer Herausgebe
   (dl-de/by-2-0), https://www.govdata.de/dl-de/by-2-0
   Quellenvermerk: „Datenquelle: Statistisches Bundesamt (Destatis); Datenlizenz by-2-0; eigene Berechnung/eigene Darstellung“
 
+- Internationale Energieagentur (IEA): Berichte CC BY 4.0; World Energy Outlook, Annex A
+  (Tabellen für Szenario-Projektionen) CC BY-NC-SA 4.0.
+
 - Weitere Quellen (ABDA, DKG, KZBV, Krankenhaus Rating Report, Wissenschaftliche Dienste des
-  Deutschen Bundestages u. a.) werden als Fakten mit Quellenangabe verwendet; siehe README der
-  jeweiligen Grafik.
+  Deutschen Bundestages, The Economist u. a.) werden als Fakten mit Quellenangabe verwendet;
+  siehe README der jeweiligen Grafik.
+
+Hinweis: Versionen, die vor dieser Änderung unter CC BY 4.0 veröffentlicht wurden, bleiben für
+bereits erhaltene Kopien unter CC BY 4.0 nutzbar.

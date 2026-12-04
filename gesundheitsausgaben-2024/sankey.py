@@ -190,7 +190,7 @@ bracket(36, ly["BH"][0], ly["BZ"][1], "Steuern ≈ 64", "#444441")
 
 # footer
 a(f'<line x1="60" y1="1402" x2="{W-60}" y2="1402" stroke="#E1E0D9" stroke-width="1.5"/>')
-a(f'<text x="60" y="1436" font-size="16.5" fill="{INK3}">Daten: Destatis (dl-de/by-2-0), ABDA, DKG u. a.; eigene Berechnung, Ströme teils geschätzt · Grafik: Dr. Florian Rauser, CC BY 4.0</text>')
+a(f'<text x="60" y="1436" font-size="16.5" fill="{INK3}">Daten: Destatis (dl-de/by-2-0), ABDA, DKG u. a.; eigene Berechnung, Ströme teils geschätzt · Grafik: Dr. Florian Rauser, CC BY-NC 4.0</text>')
 a(f'<text x="60" y="1466" font-size="18" font-weight="600" fill="{INK2}">Daten, Methodik &amp; Quellen: github.com/unverhandelbar/sharepics</text>')
 a('</svg>')
 open("grafik/gesundheitsausgaben_2024_sankey.svg", "w").write("\n".join(out))

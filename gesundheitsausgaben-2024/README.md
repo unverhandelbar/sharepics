@@ -112,6 +112,6 @@ Die Rechnung steckt vollständig in [sankey.py](sankey.py); die Zahlen liegen in
 
 ## Lizenz
 
-Grafik, Texte und eigene Berechnungen: CC BY 4.0, Dr. Florian Rauser. Destatis-Daten: Datenlizenz Deutschland – Namensnennung – 2.0 (dl-de/by-2-0). Siehe [LICENSE](../LICENSE).
+Grafik, Texte und eigene Berechnungen: CC BY-NC 4.0, Dr. Florian Rauser; kommerzielle Nutzung auf Anfrage. Destatis-Daten: Datenlizenz Deutschland – Namensnennung – 2.0 (dl-de/by-2-0). Siehe [LICENSE](../LICENSE).
 
 Fehler gefunden? Gern als Issue melden.
