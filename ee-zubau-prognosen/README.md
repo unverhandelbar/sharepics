@@ -46,8 +46,8 @@ Im STEPS-Vergleich bleibt das Niveau über die Jahrgänge 2024–2026 weitgehend
 
 ## Dateien
 
-- `daten_ist.csv`, `daten_prognosen.csv` – Daten inkl. Status und Quelle (Prüfreihe `pruef_weo2023` wird nicht geplottet)
-- `grafik.py` – erzeugt `ee_prognosen.png` (2160 × 2700 px) und `ee_prognosen.svg`
+- `daten/daten_ist.csv`, `daten/daten_prognosen.csv` – Daten inkl. Status und Quelle (Prüfreihe `pruef_weo2023` wird nicht geplottet)
+- `grafik.py` – erzeugt `grafik/ee_prognosen.png` (2160 × 2700 px), `.svg` und `.pdf`
 
 ## Quellen
 

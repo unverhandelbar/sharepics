@@ -2,9 +2,10 @@
 Methodik wie Vorlage: rote Ist-Linie + aktuelle Jahresprognose; graue Linien = WEO-Szenario mit
 bestehenden Politiken (untere Schätzung), Start im Erscheinungsjahr auf der roten Linie,
 Punkte = Ø jährlicher Zubau der Periode, eingezeichnet am Periodenende.
-Aufruf: python3 grafik.py -> ee_prognosen.png (2160x2700) und ee_prognosen.svg
+Aufruf: python3 grafik.py -> grafik/ee_prognosen.png (2160x2700), .svg und .pdf
 """
 import csv
+import os
 from collections import defaultdict
 import matplotlib
 matplotlib.use("Agg")
@@ -18,10 +19,13 @@ plt.rcParams["font.family"] = ["Inter", "DejaVu Sans"]
 
 BG, INK, MUTED, GRID = "#ECE9E1", "#1A1A1A", "#5F5F5F", "#CFCBC2"
 RED, GRAY = "#D7263D", "#A9A49A"
+HIER = os.path.dirname(os.path.abspath(__file__))
+D = lambda f: os.path.join(HIER, "daten", f)
+G = lambda f: os.path.join(HIER, "grafik", f)
 
-ist = [(int(r["jahr"]), float(r["zubau_gw"])) for r in csv.DictReader(open("daten_ist.csv"))]
+ist = [(int(r["jahr"]), float(r["zubau_gw"])) for r in csv.DictReader(open(D("daten_ist.csv")))]
 reihen = defaultdict(list)
-for r in csv.DictReader(open("daten_prognosen.csv")):
+for r in csv.DictReader(open(D("daten_prognosen.csv"))):
     reihen[(r["reihe"], r["typ"])].append((float(r["jahr"]), float(r["zubau_gw"])))
 
 fig = plt.figure(figsize=(10.8, 13.5), dpi=100, facecolor=BG)
@@ -76,5 +80,6 @@ fig.text(0.07, 0.045, "Daten: IEA (CC BY 4.0, WEO-Annex CC BY-NC-SA 4.0), Vorlag
          fontsize=10.2, color=INK, va="bottom")
 fig.text(0.07, 0.022, "Daten, Methodik & Quellen: github.com/unverhandelbar/sharepics", fontsize=10.2, color=INK, va="bottom")
 
-fig.savefig("ee_prognosen.png", facecolor=BG, dpi=200)
-fig.savefig("ee_prognosen.svg", facecolor=BG)
+fig.savefig(G("ee_prognosen.png"), facecolor=BG, dpi=200)
+fig.savefig(G("ee_prognosen.svg"), facecolor=BG)
+fig.savefig(G("ee_prognosen.pdf"), facecolor=BG)
